@@ -8,7 +8,6 @@
 | File | Content |
 |---|---|
 | `TEMview_Challenge1_TwinVsReality.zip` | all code, results, notebook, verification scripts and the full README (unzip and read `README.md`) |
-| `challenge1_summary.pdf` | 2-page project summary |
 | `Twin_vs_Reality_Challenge1.pptx` | slides: physics, methods, results, conclusions |
 
 ## Results
